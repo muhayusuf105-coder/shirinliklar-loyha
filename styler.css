@@ -1,0 +1,229 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    line-height: 1.6;
+    color: #000;
+    background-color: #081130;
+}
+
+.container {
+    max-width: 1446px;
+    margin: 0 auto;
+    padding: 0 120px;
+}
+
+.header {
+    background-image: url(img/hero-img-3\ shirnlik.png);
+}
+
+.header__list {
+    display: flex;
+    list-style: none;
+}
+
+.header__link {
+    color: white;
+}
+
+.wrap-w {
+    padding-left: 550px;
+    display: flex;
+}
+
+.header-icon {
+    padding: 5px;
+    padding-right: 10px;
+    padding-left: 5px;
+    color: aliceblue;
+}
+
+.header-contnet {
+    padding: 20px;
+    color: aliceblue;
+    display: flex;
+}
+
+.pading {
+    display: flex;
+    padding-left: 450px;
+}
+
+.wrap {
+    padding-right: 30px;
+    display: flex;
+}
+
+.header-text {
+    width: 122px;
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0%;
+
+}
+
+.header-text1 {
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+
+.wrap-t {
+    padding-right: 30px;
+
+}
+
+.header-a1 {
+    cursor: pointer;
+    color: aliceblue;
+}
+
+.header-icon1 {
+    padding-right: 10px;
+    padding: 5px;
+}
+
+.wrap:hover {
+    cursor: pointer;
+    color: #FED84C;
+}
+
+.wrap-t:hover {
+    cursor: pointer;
+    color: #FED84C;
+}
+
+.header-a {
+    width: 179px;
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 143%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: aliceblue;
+}
+
+.header-a:hover {
+
+    cursor: pointer;
+    color: #FED84C;
+}
+
+.hero-content {
+    color: aliceblue;
+}
+
+.hero {
+    padding-top: 190px;
+    height: 1000px;
+    background-position: center;
+    background-image: url(img/hero-img-3\ shirnlik.png);
+}
+
+.hero-btn {
+
+    color: black;
+    background-color: aliceblue;
+    width: 132px;
+    height: 37px;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 5px;
+    padding: 5px 20px;
+}
+.hero-button{
+    font-family: "Montserrat";
+font-weight: 400;
+font-size: 11px;
+line-height: 150%;
+letter-spacing: 10%;
+vertical-align: middle;
+text-transform: uppercase;
+
+    color: black;
+}
+.hero-btn:hover{
+    background-color: #ffc800;
+}
+
+.hero-title {
+    padding-top: 30px;
+    padding-bottom: 25px;
+    width: 647px;
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 60px;
+    letter-spacing: -1px;
+
+}
+
+.hero-text {
+    width: 544px;
+    font-family: "Montserrat";
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 143%;
+    letter-spacing: 0%;
+
+}
+
+.wrapper-btn {
+    padding-top: 40px;
+    display: flex;
+}
+
+.wrap-btn1 {    
+    width: 277px;
+    height: 88px;
+    background-color: #FED84C;
+    opacity: 1;
+    gap: 10px;
+    border-radius: 8px;
+    padding-top: 30px;
+    padding-right: 50px;
+    padding-bottom: 30px;
+    padding-left: 50px;
+
+}
+.wrap-btn1:hover{
+    background-color: #ffc800;
+}
+
+.wrap-button1 {
+    font-family: "Montserrat";
+    font-weight: 500;
+    font-size: 15px;
+    color: #000;
+    line-height: 152%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+.wrap-button2{
+    padding: 20px;
+    width: 210px;
+    font-family: "Montserrat";
+font-weight: 400;
+font-size: 15px;
+line-height: 160%;
+letter-spacing: 0%;
+    padding-left: 20px;
+    color: aliceblue;
+
+}
