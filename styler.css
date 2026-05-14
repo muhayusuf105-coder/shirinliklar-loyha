@@ -128,9 +128,11 @@ body {
 }
 
 .hero {
+    background-position: center;
+    background-size: cover;
     padding-top: 190px;
     height: 1000px;
-    background-position: center;
+
     background-image: url(img/hero-img-3\ shirnlik.png);
 }
 
@@ -215,6 +217,16 @@ text-transform: uppercase;
     vertical-align: middle;
 
 }
+.shrin-img{
+    width: 380px;
+height: 245px;
+opacity: 1;
+}
+.shirinlik-wrapper{ 
+    display: flex;
+    gap: 20px;
+  margin-top: 50px;
+}
 .wrap-button2{
     padding: 20px;
     width: 210px;
@@ -225,5 +237,68 @@ line-height: 160%;
 letter-spacing: 0%;
     padding-left: 20px;
     color: aliceblue;
+
+}
+.shirin-btn:hover{
+    background-color: #ffc800;
+}
+.shirin-te{
+   
+      font-family: "Montserrat";
+font-weight: 500;
+font-size: 24px;
+line-height: 150%;
+letter-spacing: 0%;
+}
+.shrin-title{
+    font-family: "Montserrat";
+font-weight: 500;
+font-size: 48px;
+line-height: 60px;
+letter-spacing: -1px;
+text-align: center;
+vertical-align: bottom;
+}
+.shirinlik{
+max-width: 100%;
+height: 1926px;
+top: 1233px;
+background-color: #FFFFFF;
+opacity: 1;
+
+}
+.shirin-t{
+    padding-top: 50px;
+    padding-bottom: 12px;
+}
+.shirin-text{
+    font-family: "Montserrat";
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0%;
+padding-bottom: 25px;
+    width: 240px;
+}
+.shirin-tt{
+    font-family: "Montserrat";
+font-weight: 500;
+font-size: 24px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+.shirin-btn{
+    width: 163px;
+height: 68px;
+background-color: #FED84C;
+opacity: 1;
+gap: 10px;
+margin-top: 20px;
+border-radius: 8px;
+padding-top: 20px;
+padding-right: 40px;
+padding-bottom: 20px;
+padding-left: 40px;
 
 }
